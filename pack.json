@@ -1,0 +1,64 @@
+{
+  "id": "pk-17f81f",
+  "name": "agentic-government",
+  "title": "Agentic government",
+  "description": "A registry as source of truth, plans instead of lists, a rights matrix by directorate, and sixteen skills for running a cabinet, steering projects and digitalising public services.",
+  "suits": "A ministry's cabinet, a directorate, a city hall or an agency that wants to run its daily work with AI agents it owns, in its own repositories.",
+  "status": "experimental",
+  "requires": {
+    "kit": "2026-12-03",
+    "services": [
+      "GitHub"
+    ]
+  },
+  "adds": {
+    "skills": [
+      "activity-report",
+      "backward-planning",
+      "case-copilot",
+      "data-audit",
+      "funding-request",
+      "intake",
+      "note-to-authority",
+      "official-letter",
+      "plans",
+      "prepare-meeting",
+      "roadbook",
+      "service-assistant",
+      "service-catalogue",
+      "setup-administration",
+      "strategy",
+      "task-force",
+      "vendor-review"
+    ],
+    "formats": [
+      "registry.md",
+      "plans.md",
+      "organigram.md",
+      "note.md"
+    ],
+    "templates": [
+      "registry",
+      "plans"
+    ]
+  },
+  "settings": {
+    "administrationName": {
+      "description": "The administration's full official name, as it appears on its letterhead."
+    },
+    "shortName": {
+      "description": "The acronym or short name staff use every day."
+    },
+    "language": {
+      "description": "The language the rules and notes are written in.",
+      "default": "fr"
+    },
+    "githubOrganization": {
+      "description": "The GitHub organization the administration owns, where its repositories live."
+    },
+    "decisionMakers": {
+      "description": "Who may record a decision as taken: usually the minister and the chief of staff."
+    }
+  },
+  "extractedFrom": "Written from experience running the agentic-organization kit in public-sector settings. Generic by design: it holds no data, document or procedure of any administration."
+}
