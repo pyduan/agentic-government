@@ -14,6 +14,7 @@ copilot. It is worth more than any of them.
 2. **Sources first.** Each field cites where it comes from (a regulation, an official page, a desk
    officer's answer with name and date). A field nobody checked says so.
 3. **One source of truth**, from which the portal, the assistant and any export are generated.
+   What the portal shows a citizen follows `service-assistant` ▸ *What a citizen reads*.
 4. **Owners check their records** on a schedule; the catalogue shows its age per record.
 5. **Choose pilots** with the administration: a few services with high demand, a clear owner and
    few legal blockers. Write the choice and its reasons in `decisions.md`.
